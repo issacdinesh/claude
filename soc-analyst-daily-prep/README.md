@@ -23,10 +23,10 @@ Both parts land together in a new GitHub issue each run.
   [`anthropics/claude-code-action`](https://github.com/anthropics/claude-code-action),
   and can also be triggered manually from the Actions tab
   ("Run workflow").
-- `soc-quiz-history/topic-rotation.md` tracks which of the 8 topics
-  runs next.
-- `soc-quiz-history/asked-questions.md` logs every question that's
-  been asked, so the quiz generator can avoid repeats.
+- `soc-analyst-daily-prep/topic-rotation.md` tracks which of the 8
+  topics runs next.
+- `soc-analyst-daily-prep/asked-questions.md` logs every question
+  that's been asked, so the quiz generator can avoid repeats.
 - The workflow commits its updates to these two files back to the
   branch on every run, and opens one new issue with the quiz and job
   scan results.

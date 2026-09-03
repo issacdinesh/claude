@@ -31,21 +31,23 @@ jobs:
 
             ## Part 1 — Quiz
 
-            1. Read `soc-quiz-history/topic-rotation.md`. Note the current
-               `next_topic_index` and the numbered topic list.
+            1. Read `soc-analyst-daily-prep/topic-rotation.md`. Note the
+               current `next_topic_index` and the numbered topic list.
             2. Today's topic is the list entry at that index (0-indexed).
-            3. Read `soc-quiz-history/asked-questions.md` and look at any
-               prior entries for today's topic so you don't repeat them.
+            3. Read `soc-analyst-daily-prep/asked-questions.md` and look
+               at any prior entries for today's topic so you don't
+               repeat them.
             4. Write a 5-question multiple-choice quiz on today's topic,
                pitched at SOC analyst interview difficulty. For each
                question give 4 answer options (A-D), mark the correct
                one, and include a short explanation of why it's correct
                (and briefly why the main distractor is wrong, where useful).
             5. Append a new dated section to
-               `soc-quiz-history/asked-questions.md` listing just the 5
-               question texts (no answers needed there) under a heading
-               `## <date> — <topic name>`, keeping all earlier entries.
-            6. Update `soc-quiz-history/topic-rotation.md`:
+               `soc-analyst-daily-prep/asked-questions.md` listing just
+               the 5 question texts (no answers needed there) under a
+               heading `## <date> — <topic name>`, keeping all earlier
+               entries.
+            6. Update `soc-analyst-daily-prep/topic-rotation.md`:
                - set `next_topic_index` to `(current index + 1) mod 8`
                - update the "Last run" section with today's date and the
                  topic you just used
