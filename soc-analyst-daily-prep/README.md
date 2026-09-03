@@ -14,32 +14,25 @@ Every weekday morning this repo automatically:
    master's in cybersecurity, PNPT, and a Sentinel/KQL home-lab
    portfolio, and clearance-required postings flagged.
 
-Both parts land together in a new GitHub issue each run.
+Both parts are delivered as a Claude Code Remote session each weekday
+morning — no GitHub Actions, no separate API key/billing. It runs on
+the same account/session access as this repo's Claude sessions.
 
 ## How it works
 
-- `.github/workflows/soc-analyst-daily.yml` runs on a weekday cron
-  schedule (12:00 UTC, i.e. ~7-8am US Eastern) via
-  [`anthropics/claude-code-action`](https://github.com/anthropics/claude-code-action),
-  and can also be triggered manually from the Actions tab
-  ("Run workflow").
+- A Claude Code Remote **Routine** (a recurring scheduled trigger,
+  weekdays ~7-8am US Eastern) spawns a fresh session each morning. That
+  session generates the quiz, runs the job scan, and posts the result
+  directly in that session (with a push/email notification).
 - `soc-analyst-daily-prep/topic-rotation.md` tracks which of the 8
   topics runs next.
 - `soc-analyst-daily-prep/asked-questions.md` logs every question
   that's been asked, so the quiz generator can avoid repeats.
-- The workflow commits its updates to these two files back to the
-  branch on every run, and opens one new issue with the quiz and job
-  scan results.
+- Each run commits its updates to these two files back to this branch,
+  so state carries over between mornings.
 
-## One-time setup
+## Changing the schedule or content
 
-1. Add an `ANTHROPIC_API_KEY` secret to this repository (Settings →
-   Secrets and variables → Actions) — the workflow needs it to call
-   Claude.
-2. GitHub only fires `schedule` triggers from the repository's
-   **default branch**. If this branch isn't already the default,
-   merge it (or ask for a PR) so the schedule actually starts running.
-3. Optionally use the "Run workflow" button on the
-   `SOC Analyst Daily Quiz & Job Scan` workflow in the Actions tab to
-   trigger a run immediately instead of waiting for the next weekday
-   morning.
+The Routine's prompt and cron schedule live in the Claude Code Remote
+account that owns this automation, not in this repo — ask that Claude
+session to adjust the time, topics, or job-search criteria.
