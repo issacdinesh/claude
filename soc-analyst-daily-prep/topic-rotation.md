@@ -15,7 +15,7 @@ after topic 8:
 
 ## State
 
-`next_topic_index: 0`
+`next_topic_index: 1`
 
 (0-indexed into the list above, wrapping mod 8. The workflow reads this
 value, uses that topic for today's quiz, then updates this file to
@@ -23,5 +23,5 @@ value, uses that topic for today's quiz, then updates this file to
 
 ## Last run
 
-- Date: (not yet run)
-- Topic used: (none yet — first scheduled run will start at index 0, "SIEM / Microsoft Sentinel operations")
+- Date: 2026-12-28
+- Topic used: SIEM / Microsoft Sentinel operations (index 0)
