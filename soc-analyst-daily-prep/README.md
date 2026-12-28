@@ -2,12 +2,12 @@
 
 Every weekday morning this repo automatically:
 
-1. **Generates a 5-question SOC analyst interview quiz** (multiple
-   choice, with explanations), rotating daily across: SIEM/Sentinel
-   operations, KQL, Windows event log analysis, incident response
-   (NIST 800-61), networking/packet analysis, phishing/email analysis,
-   MITRE ATT&CK, and EDR concepts. Previously-asked questions are
-   tracked so topics don't repeat verbatim.
+1. **Generates a 5-question SOC analyst interview quiz as a PDF**
+   (multiple choice, with explanations), rotating daily across:
+   SIEM/Sentinel operations, KQL, Windows event log analysis, incident
+   response (NIST 800-61), networking/packet analysis, phishing/email
+   analysis, MITRE ATT&CK, and EDR concepts. Previously-asked questions
+   are tracked so topics don't repeat verbatim.
 2. **Scans the web for SOC Analyst job postings** from the last 24
    hours mentioning Microsoft Sentinel, KQL, or Azure, for remote
    (US) or Raleigh, NC roles — with a fit note for a candidate with a
@@ -38,10 +38,13 @@ runs on the same account/session access as this repo's Claude sessions.
   topics runs next.
 - `soc-analyst-daily-prep/asked-questions.md` logs every question
   that's been asked, so the quiz generator can avoid repeats.
+- `soc-analyst-daily-prep/quizzes/<date>-<topic>.pdf` is each day's
+  quiz as a PDF.
 - `soc-analyst-daily-prep/application-drafts/<date>.md` holds each
   day's drafted bullets/cover notes, one file per day.
 - Each run commits its updates to these files back to this branch, so
-  state carries over between mornings.
+  state carries over between mornings, and verifies the push actually
+  landed (checked against the remote) before reporting success.
 
 ## Changing the schedule or content
 
