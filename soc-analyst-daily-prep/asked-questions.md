@@ -15,3 +15,11 @@ comes back around.
 3. An authorized penetration test will run from one known IP for the next five days. You want incidents involving that IP tagged and closed automatically, with this handling ending by itself afterwards. What is the simplest suitable option?
 4. Verbose firewall allow logs dominate your Sentinel bill. They are rarely searched except during investigations, but firewall deny and threat logs feed several scheduled analytics rules. Which approach best controls cost without losing detections?
 5. A domain controller detection rule has produced no alerts for three weeks. The rule is enabled and shows successful runs. What should you check first?
+
+### Also asked this day (recovered from the original 10:00 UTC run, saved separately)
+
+1. You need a Sentinel detection to fire as soon as possible after a break-glass account signs in. Which analytics rule type fits best?
+2. A scheduled rule runs every 5 minutes with a 5-minute lookback, but its log source arrives about 8 minutes late and detections are being missed. What is the best fix?
+3. Your SOC wants every new low-severity incident from one analytics rule tagged and assigned to the Tier 1 queue, with no external systems involved. What should you use?
+4. What is the main operational benefit of configuring entity mapping on an analytics rule?
+5. A port-scan rule generates 200 incidents a day, nearly all from two authorized vulnerability scanners. What is the best tuning approach?
