@@ -23,3 +23,11 @@ comes back around.
 3. Your SOC wants every new low-severity incident from one analytics rule tagged and assigned to the Tier 1 queue, with no external systems involved. What should you use?
 4. What is the main operational benefit of configuring entity mapping on an analytics rule?
 5. A port-scan rule generates 200 incidents a day, nearly all from two authorized vulnerability scanners. What is the best tuning approach?
+
+## 2026-12-29 — KQL (Kusto Query Language)
+
+1. You are hunting for the whole word "mimikatz" in ProcessCommandLine across 30 days of DeviceProcessEvents, and the query is timing out. Which filter is the best choice?
+2. You join failed sign-ins (left) to successful sign-ins (right) on IPAddress using | join (Successes) on IPAddress, with no kind specified. Some failed sign-ins that share an IP address are missing from the results. Why?
+3. DeviceInfo holds many records per device. You need the single most recent full record for each device. Which query does this?
+4. You want to detect password spraying in SigninLogs: one IP address failing against many different accounts. After filtering to ResultType == "50126" (invalid username or password), which aggregation fits best?
+5. Today holds processes seen in the last day, and Baseline holds processes seen in the previous 14 days. You want only the processes that are new today. Which join completes Today | join kind=____ Baseline on SHA256?
