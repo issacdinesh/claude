@@ -31,3 +31,11 @@ comes back around.
 3. DeviceInfo holds many records per device. You need the single most recent full record for each device. Which query does this?
 4. You want to detect password spraying in SigninLogs: one IP address failing against many different accounts. After filtering to ResultType == "50126" (invalid username or password), which aggregation fits best?
 5. Today holds processes seen in the last day, and Baseline holds processes seen in the previous 14 days. You want only the processes that are new today. Which join completes Today | join kind=____ Baseline on SHA256?
+
+## 2026-12-30 — Windows event log analysis
+
+1. A workstation logs Event ID 4624 with Logon Type 9, logon process "seclogo" and authentication package Negotiate. No administrator was using runas at the time. What does this most likely indicate?
+2. On a domain controller, one standard user account generates 45 Event ID 4769 entries in two minutes. Each is for a different service account, with Ticket Encryption Type 0x17. Which attack best fits?
+3. You are investigating suspicious PowerShell on a server. Event ID 4688 records powershell.exe starting, but the Process Command Line field is empty on every event. What should you change so future events include it?
+4. A server records hundreds of Event ID 4625 entries from one source IP. Each uses a different username, and nearly all show Sub Status 0xC0000064. What does this tell you?
+5. On a file server you see, within seconds: Event ID 4624 Logon Type 3 from a workstation, Event ID 5145 showing an .exe written to ADMIN$, then Event ID 7045 for a new service running that file. What is the best interpretation?
