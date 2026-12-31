@@ -15,7 +15,7 @@ after topic 8:
 
 ## State
 
-`next_topic_index: 3`
+`next_topic_index: 4`
 
 (0-indexed into the list above, wrapping mod 8. The workflow reads this
 value, uses that topic for today's quiz, then updates this file to
@@ -23,5 +23,5 @@ value, uses that topic for today's quiz, then updates this file to
 
 ## Last run
 
-- Date: 2026-12-30
-- Topic used: Windows event log analysis (index 2)
+- Date: 2026-12-31
+- Topic used: Incident response (NIST SP 800-61) (index 3)

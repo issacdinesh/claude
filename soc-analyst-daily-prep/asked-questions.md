@@ -39,3 +39,11 @@ comes back around.
 3. You are investigating suspicious PowerShell on a server. Event ID 4688 records powershell.exe starting, but the Process Command Line field is empty on every event. What should you change so future events include it?
 4. A server records hundreds of Event ID 4625 entries from one source IP. Each uses a different username, and nearly all show Sub Status 0xC0000064. What does this tell you?
 5. On a file server you see, within seconds: Event ID 4624 Logon Type 3 from a workstation, Event ID 5145 showing an .exe written to ADMIN$, then Event ID 7045 for a new service running that file. What is the best interpretation?
+
+## 2026-12-31 — Incident response (NIST SP 800-61)
+
+1. EDR shows ransomware actively encrypting files on one workstation, and the same host is opening SMB sessions to two file servers. What should you do first?
+2. NIST SP 800-61 Rev. 3 (April 2025) replaced Rev. 2. How does it change the way incident response is framed?
+3. A phished user's Microsoft 365 account is being used by an attacker. The help desk has reset the password, but the attacker still appears active in the mailbox. What was most likely missed?
+4. You must collect evidence from a running, compromised server before it is rebuilt. Following the order of volatility, which sequence is best?
+5. Four incidents are open. Weighing functional impact, information impact and recoverability, which should be handled first?
