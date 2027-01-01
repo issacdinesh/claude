@@ -47,3 +47,11 @@ comes back around.
 3. A phished user's Microsoft 365 account is being used by an attacker. The help desk has reset the password, but the attacker still appears active in the mailbox. What was most likely missed?
 4. You must collect evidence from a running, compromised server before it is rebuilt. Following the order of volatility, which sequence is best?
 5. Four incidents are open. Weighing functional impact, information impact and recoverability, which should be handled first?
+
+## 2027-01-01 — Networking / packet analysis
+
+1. In a packet capture, one external host sends a SYN to TCP 443 on your server. The server replies SYN/ACK, and the external host immediately sends RST. The same host repeats this against many other ports. What does the exchange on 443 tell you?
+2. A workstation makes a small HTTPS connection to the same rarely seen domain about every 60 seconds, day and night, with slight timing variation and nearly identical sizes. What is the best interpretation and next step?
+3. DNS logs show one host sending thousands of TXT queries an hour. Each has a long, random-looking, unique subdomain, and all sit under the same parent domain. What is most likely happening?
+4. Several workstations on one subnet suddenly update their ARP entry for the default gateway to a new MAC address. That MAC belongs to another workstation, which is sending repeated unsolicited ARP replies. What is the best conclusion?
+5. You capture a TLS 1.3 session with no decryption available and no Encrypted Client Hello in use. Which information can you still get from the packets?
